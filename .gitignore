@@ -1,0 +1,22 @@
+# OS/IDE
+.DS_Store
+.vscode/**
+
+# Dependencies & build outputs
+node_modules/
+app/node_modules/
+dist/
+app/dist/
+coverage/
+
+# Env files (keep example)
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+*.log

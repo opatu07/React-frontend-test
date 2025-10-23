@@ -1,0 +1,19 @@
+services:
+  web:
+   # Dockerfileの位置を指定
+    build: .
+   # ホストのディレクトリをコンテナ内にマウント(共有)する
+    volumes:
+      - ./app:/src
+      - node_modules:/src/node_modules
+   # ポートフォワーディングの設定 ホストとコンテナのポートを紐づける
+    ports:
+      - "5173:5173"
+   # 環境変数の設定 開発時、本番時で切り替え必須
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+
+volumes:
+  node_modules:
+
